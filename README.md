@@ -2,7 +2,7 @@
 
 Dashboard en **Power BI** que analiza si Argentina alcanzó la meta de la **Ley 27.191** (20 % de la demanda eléctrica cubierta con energías renovables) y cómo se movieron la generación y la demanda entre 2015 y 2025.
 
-![Portada del dashboard](img/portada.png)
+![Portada del dashboard](img/1-portada.png)
 
 ## Reporte interactivo
 
@@ -49,7 +49,7 @@ Esquema en estrella:
 - **Dimensiones:** `Dim_Calendario`, `Dim_Region`, `Dim_Tecnologia`
 - Tabla `Medidas` separada para organizar el DAX
 
-![Modelo de datos](img/modelo.png)
+![Modelo de datos](img/8-modelo de datos.png)
 
 **Relaciones** (todas muchos-a-uno, con filtro en una dirección: de la dimensión hacia la tabla de hechos):
 
@@ -90,12 +90,19 @@ Datos de generación y demanda eléctrica mensual de Argentina (CAMMESA). *(Comp
 Power BI Desktop · Power Query (M) · DAX · Modelado dimensional
 
 ## Capturas
-
-Agregá las imágenes en una carpeta `/img` y referencialas así:
-
 ```
-![Portada](img/portada.png)
-![Generación vs demanda](img/generacion-demanda.png)
+
+![Meta](img/2-Meta.png)
+
+![Tecnologías](img/3-Tecnolog%C3%ADa.png)
+
+![Generación vs demanda](img/4-Generaci%C3%B3n%20vs%20demanda.png)
+
+![Región](img/5-Regi%C3%B3n.png)
+
+![Conclusiones](img/6-Conclusiones.png)
+
+![Recomendaciones](img/7-Recomendaciones.png)
 ```
 
 ## Archivos

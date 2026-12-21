@@ -95,7 +95,7 @@ Power BI Desktop · Power Query (M) · DAX · Modelado dimensional
 
 ![Tecnologías](img/3-Tecnología.png)
 
-![Generación vs demanda](img/4-Generación vs demanda.png)
+![Generación vs demanda](img/4-Generaci%C3%B3n%20vs%20demanda.png)
 
 ![Región](img/5-Región.png)
 

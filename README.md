@@ -90,7 +90,6 @@ Datos de generación y demanda eléctrica mensual de Argentina (CAMMESA). *(Comp
 Power BI Desktop · Power Query (M) · DAX · Modelado dimensional
 
 ## Capturas
-```
 
 ![Meta](img/2-Meta.png)
 
@@ -103,7 +102,6 @@ Power BI Desktop · Power Query (M) · DAX · Modelado dimensional
 ![Conclusiones](img/6-Conclusiones.png)
 
 ![Recomendaciones](img/7-Recomendaciones.png)
-```
 
 ## Archivos
 

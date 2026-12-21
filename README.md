@@ -49,7 +49,7 @@ Esquema en estrella:
 - **Dimensiones:** `Dim_Calendario`, `Dim_Region`, `Dim_Tecnologia`
 - Tabla `Medidas` separada para organizar el DAX
 
-![Modelo de datos](img/8-Modelo de datos.png)
+![Modelo de datos](img/8-Modelo%20de%20datos.png)
 
 **Relaciones** (todas muchos-a-uno, con filtro en una dirección: de la dimensión hacia la tabla de hechos):
 
